@@ -82,13 +82,33 @@ Fan curves and a BIOS update helper in one simple app. Early version, only teste
 </tr>
 </table>
 
+## Mods and plugins
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/yakuda-stack/VR-RearView"><img src="assets/vr-rearview.svg" width="64" align="left" alt=""></a>
+<b><a href="https://github.com/yakuda-stack/VR-RearView">VR-RearView</a></b><br>
+<img src="https://img.shields.io/badge/Cyberpunk_2077-e6d600" alt="Cyberpunk 2077"> <img src="https://img.shields.io/badge/VR-3b4252" alt="VR"> <img src="https://img.shields.io/github/v/tag/yakuda-stack/VR-RearView?label=version&color=5b8dc9" alt="Version">
+<br clear="left"><br>
+A rear-view mirror for your car in Cyberpunk 2077 VR: a tablet shows what is behind you, no ray tracing needed. Installs with one click in <a href="https://github.com/yakuda-stack/yakuda-connect">yakuda-connect</a> or by hand from the <a href="https://github.com/yakuda-stack/VR-RearView/releases/latest">download</a>. Needs the <a href="https://github.com/dariulone/cyberpunk-vr-port">CyberpunkVR Port</a>.
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/yakuda-stack/Dream-Chatbox-Plugins"><img src="assets/dream-chatbox-plugins.svg" width="64" align="left" alt=""></a>
+<b><a href="https://github.com/yakuda-stack/Dream-Chatbox-Plugins">Dream-Chatbox-Plugins</a></b><br>
+<img src="https://img.shields.io/badge/Python-3776ab?logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Linux_%7C_Windows-3b4252" alt="Linux | Windows"> <img src="https://img.shields.io/github/v/tag/yakuda-stack/Dream-Chatbox-Plugins?label=version&color=5b8dc9" alt="Version">
+<br clear="left"><br>
+Official plugins for <a href="https://github.com/yakuda-stack/OSC-DreamChatbox">OSC-DreamChatbox</a>, for example VRCOSC modules, OSCLeash, stream stats and world stats. With a template for your own.
+</td>
+</tr>
+</table>
+
 <details>
 <summary><b>Helpers and builds</b></summary>
 <br>
 
 | Repo | What it is for |
 |---|---|
-| [Dream-Chatbox-Plugins](https://github.com/yakuda-stack/Dream-Chatbox-Plugins) | Official plugins for OSC-DreamChatbox and a template for your own |
 | [Chaotic-AUR-Setup](https://github.com/yakuda-stack/Chaotic-AUR-Setup) | Sets up the Chaotic-AUR on Arch with one command |
 | [wivrn-builds](https://github.com/yakuda-stack/wivrn-builds) | WiVRn as a finished package for Debian 13 and LMDE 7 (unofficial) |
 | [vr-tools-builds](https://github.com/yakuda-stack/vr-tools-builds) | Finished Linux files of obah, XR HOTAS and xrBinder |
